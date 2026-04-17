@@ -10,14 +10,14 @@ The project is split into two scripts:
 
 2. **`generate_story.py`** — Loads the trained model and runs an interactive CLI where you enter up to 3 words. The generator structures each story into three parts: an introduction, a heart section where your seed words are naturally woven in, and a conclusion.
   
-3. ## Project Structure
+## Project Structure
   
-4. ```
+```
       Markov-Chain-Story-AI/
       ├── train_model.py       # Train the Markov chain on your dataset
       ├── generate_story.py    # Interactive story generator
       └── markov_model.json.gz # Saved model (generated after training)
-      ```
+```
 
 ## Getting Started
 
@@ -70,7 +70,4 @@ The old keeper walked slowly through the mist...
 - `collections.defaultdict` — for building the Markov chain
 - `gzip` + `json` — for compressed model serialization
 - `re` — for text preprocessing
-       
-- ## Author
-       
-- **Sumant Varanasi** — [GitHub](https://github.com/Sumant-varanasi)
+
